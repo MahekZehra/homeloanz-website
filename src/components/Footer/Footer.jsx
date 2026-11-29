@@ -74,7 +74,7 @@ function Footer() {
                   href="tel:+971501234567"
                   className="transition hover:text-blue-400"
                 >
-                +971 52 303 0180
+                +971582033037
                 </a>
               </div>
 
@@ -153,7 +153,7 @@ function Footer() {
               </a>
 
               <a
-                href="https://wa.me/971523030180"
+                href="https://wa.me/+971582033037"
                 onClick={() => trackGA4Event("whatsapp_click", { button_location: "footer_social" })}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -295,7 +295,7 @@ function Footer() {
 
       {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/971523030180"
+        href="https://wa.me/+971582033037"
         onClick={() => trackGA4Event("whatsapp_click", { button_location: "floating_button" })}
         target="_blank"
         rel="noopener noreferrer"
